@@ -1,0 +1,16 @@
+Strings (Two Pointers and Sliding Window)
+
+1. https://leetcode.com/problems/reverse-string/
+2. https://leetcode.com/problems/valid-palindrome/description/
+3. https://leetcode.com/problems/valid-palindrome-ii/description/
+4. https://leetcode.com/problems/longest-palindromic-substring/  
+5. https://leetcode.com/problems/palindromic-substrings  
+6. https://leetcode.com/problems/find-all-anagrams-in-a-string 
+7. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/ 
+8. https://leetcode.com/problems/permutation-in-string/description/
+9. https://leetcode.com/problems/minimum-window-substring/description/
+10. https://leetcode.com/problems/substring-with-concatenation-of-all-words/description/
+11. https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/description/
+12. https://leetcode.com/problems/string-compression/description/
+13. https://leetcode.com/problems/backspace-string-compare/description/
+14. https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1 
